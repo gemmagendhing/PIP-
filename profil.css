@@ -1,0 +1,330 @@
+/* ===== profil.css : halaman Profil ===== */
+
+/* ===== PALET (dari tabel) ===== */
+body {
+  --sidebar: #2F4A3C;
+  --bg: #FBF0EA;
+  --card: #F8CDD0;
+  --coral: #E8707A;
+  --banner: #C4525B;
+  --sage: #C9C8A8;
+  --teks: #2B2B2B;
+  --tile: rgba(255, 255, 255, 0.55);
+}
+
+body:has(#mode:checked) {
+  --sidebar: #1F3A2D;
+  --bg: #141D18;
+  --card: #223029;
+  --coral: #B8BC94;
+  --banner: #2F4A3C;
+  --sage: #B8BC94;
+  --teks: #F3E6DF;
+  --tile: rgba(255, 255, 255, 0.07);
+}
+
+/* ===== DASAR ===== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+body {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--teks);
+  font-family: Arial, sans-serif;
+}
+
+h1, h2, h3 {
+  font-family: Georgia, serif;
+}
+
+/* ===== SIDEBAR ===== */
+aside {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  padding: 28px 16px;
+  background: var(--sidebar);
+  border-radius: 0 28px 28px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+aside h1 {
+  color: #FBF0EA;
+  font-style: italic;
+  font-size: 30px;
+  padding-left: 8px;
+}
+
+aside h1 span {
+  color: var(--coral);
+}
+
+nav {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+aside a,
+aside label.mode {
+  color: #FBF0EA;
+  text-decoration: none;
+  padding: 10px 16px;
+  border-radius: 999px;
+  font-size: 14px;
+}
+
+aside a.aktif {
+  background: var(--coral);
+  color: #2B2B2B;
+  font-weight: bold;
+}
+
+aside label.mode {
+  margin-top: auto;
+  border: 1px solid var(--sage);
+  text-align: center;
+}
+
+/* ===== KONTEN ===== */
+main {
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+section {
+  background: var(--card);
+  border-radius: 24px;
+  padding: 24px;
+}
+
+section h2 {
+  font-size: 22px;
+  margin-bottom: 16px;
+}
+
+/* ===== PROFIL ===== */
+.profil {
+  border-top: 90px solid var(--banner);
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 24px;
+  align-items: center;
+}
+
+.avatar {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background: var(--coral);
+  border: 5px solid var(--sage);
+  font-size: 48px;
+  text-align: center;
+  line-height: 90px;
+}
+
+.profil h1 {
+  font-size: 32px;
+}
+
+.profil .user {
+  font-size: 13px;
+  opacity: 0.7;
+  margin: 4px 0 8px;
+}
+
+.stat {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 14px;
+  padding: 0;
+  list-style: none;
+}
+
+.stat li {
+  background: var(--tile);
+  border-radius: 16px;
+  padding: 10px 16px;
+  font-size: 12px;
+  text-align: center;
+}
+
+.stat strong {
+  display: block;
+  font-family: Georgia, serif;
+  font-size: 24px;
+  color: var(--coral);
+}
+
+.tombol {
+  background: var(--coral);
+  color: #2B2B2B;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+  padding: 10px 22px;
+  border-radius: 999px;
+}
+/* ===== GENRE & LENCANA ===== */
+.dua {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.genre {
+  display: grid;
+  grid-template-columns: 80px 1fr 40px;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+
+progress {
+  width: 100%;
+  height: 12px;
+  accent-color: var(--coral);
+}
+
+.chip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 0;
+  list-style: none;
+}
+
+.chip li {
+  background: var(--sage);
+  color: #2B2B2B;
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+section h3 {
+  margin: 18px 0 6px;
+}
+
+section p.kecil {
+  font-size: 14px;
+  opacity: 0.8;
+  line-height: 1.5;
+}
+/* ===== FILM ===== */
+.film {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.film article {
+  background: var(--tile);
+  border-radius: 20px;
+  padding: 10px;
+}
+
+.film p.poster {
+  height: 250px;
+  border-radius: 14px;
+  padding: 12px;
+  display: flex;
+  align-items: flex-end;
+  color: #FFFFFF;
+  font-family: Georgia, serif;
+  font-weight: bold;
+}
+
+.f1 { background: linear-gradient(#F8B4BC, #A5535E); }
+.f2 { background: linear-gradient(#7CCB8E, #2A5C42); }
+.f3 { background: linear-gradient(#E8707A, #4A2030); }
+.f4 { background: linear-gradient(#FFD9A0, #A0604A); }
+
+.rating {
+  margin-top: 8px;
+  font-size: 16px;
+}
+
+.pudar {
+  opacity: 0.25;
+  filter: grayscale(1);
+}
+
+.keluar {
+  align-self: flex-start;
+  color: var(--teks);
+  border: 2px solid var(--coral);
+  text-decoration: none;
+  font-weight: bold;
+  padding: 10px 24px;
+  border-radius: 999px;
+}
+
+footer {
+  text-align: center;
+  font-size: 13px;
+  opacity: 0.7;
+}
+/* ===== MODE GELAP: tanpa pink ===== */
+body:has(#mode:checked) .avatar { border-color: #2F4A3C; color: #141D18; }
+body:has(#mode:checked) .f1 { background: linear-gradient(#B8BC94, #3E5A45); }
+body:has(#mode:checked) .f3 { background: linear-gradient(#5F7F73, #1B2A24); }
+body:has(#mode:checked) .f4 { background: linear-gradient(#D9C9A0, #6B5A3A); }
+/* ===== HP ===== */
+@media (max-width: 800px) {
+  body {
+    grid-template-columns: 1fr;
+  }
+
+  aside {
+    position: static;
+    height: auto;
+    border-radius: 0 0 24px 24px;
+    padding: 16px;
+  }
+
+  nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  aside label.mode {
+    margin-top: 0;
+  }
+
+  main {
+    padding: 16px;
+  }
+
+  .profil {
+    grid-template-columns: 1fr;
+    justify-items: start;
+  }
+
+  .dua {
+    grid-template-columns: 1fr;
+  }
+
+  .film {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* ===== TOMBOL MODE TERANG / GELAP (tanpa JS) ===== */
+#mode { display: none; }
+label.mode { cursor: pointer; }
+.mode .t-gelap { display: none; }
+body:has(#mode:checked) .mode .t-terang { display: none; }
+body:has(#mode:checked) .mode .t-gelap { display: inline; }
