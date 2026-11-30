@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PIP! - Jelajahi Film</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="Explore.css">
+</head>
+<body>
+
+    <div class="container">
+       
+        <header class="navbar">
+            <a href="#" class="logo">
+                <span class="logo-icon"></span> PIP!
+            </a>
+            <nav class="nav-links">
+                <a href="#">Beranda</a>
+                <a href="#" class="active">Jelajahi</a>
+                <a href="#">Watching List</a>
+                <a href="#">My Journal</a>
+            </nav>
+            <div class="nav-actions">
+              
+                <button id="theme-toggle" class="theme-btn" title="Ganti Tema" aria-label="Ganti Tema">
+                    🌙
+                </button>
+                <div class="profile-badge">🍓</div>
+            </div>
+        </header>
+
+      
+        <section class="hero-section">
+            <h1>Jelajahi film <span class="search-emoji">🔍</span></h1>
+            <p>Cari yang pas sama suasana hatimu hari ini.</p>
+        </section>
+
+     
+        <section class="search-container">
+            <div class="search-box">
+                <span class="search-icon">🔍</span>
+                <input type="text" placeholder="Cari judul, aktor, atau suasana...">
+                <button type="button" class="btn-cari">Cari</button>
+            </div>
+        
+        <input type="radio" name="genre-filter" id="filter-semua" checked hidden>
+        <input type="radio" name="genre-filter" id="filter-cozy" hidden>
+        <input type="radio" name="genre-filter" id="filter-romansa" hidden>
+        <input type="radio" name="genre-filter" id="filter-animasi" hidden>
+        <input type="radio" name="genre-filter" id="filter-misteri" hidden>
+        <input type="radio" name="genre-filter" id="filter-keluarga" hidden>
+        <input type="radio" name="genre-filter" id="filter-komedi" hidden>
+        <input type="radio" name="genre-filter" id="filter-dokumenter" hidden>
+
+       
+        <section class="filter-pills">
+            <label for="filter-semua" class="pill">Semua</label>
+            <label for="filter-cozy" class="pill">Cozy ☕</label>
+            <label for="filter-romansa" class="pill">Romansa 💕</label>
+            <label for="filter-animasi" class="pill">Animasi ✨</label>
+            <label for="filter-misteri" class="pill">Misteri 🗒️</label>
+            <label for="filter-keluarga" class="pill">Keluarga 🏡</label>
+            <label for="filter-komedi" class="pill">Komedi 😄</label>
+            <label for="filter-dokumenter" class="pill">Dokumenter 🌍</label>
+        </section>
+
+
+        
+        <div class="section-header">
+            <h2>Semua film</h2>
+            <span class="result-count">8 hasil</span>
+        </div>
+
+       
+        <main class="movie-grid">
+            <!-- Kartu 1 -->
+            <article class="movie-card misteri">
+                <div class="poster grad-1">
+                    <img src="apocalypseZ.jpg" alt="Apocalypse Z : New World">
+                </div>
+                <div class="card-body">
+                    <h4 class="movie-title">Apocalypse Z : New World</h4>
+                    <p class="movie-meta">2024 · 1j 38m</p>
+                    <span class="tag tag-sage">Zombie Horror</span> <span class="tag tag-sage">Drama</span>
+                    <div class="rating">⭐⭐⭐⭐</div>
+                    <button class="btn-simpan">+ Simpan</button>
+                </div>
+            </article>
+
+         
+            <article class="movie-card keluarga">
+                <div class="poster grad-2">
+                    <img src="avengersdoomsday.jpeg" alt="Avengers : Doomsday">
+                </div>
+                <div class="card-body">
+                    <h4 class="movie-title">Avengers : Doomsday</h4> 
+                    <p class="movie-meta">2026 · 2j 30m</p>
+                    <span class="tag tag-sage">Action</span> <span class="tag tag-sage">Fantasy</span>
+                    <div class="rating">⭐⭐⭐⭐⭐</div>
+                    <button class="btn-simpan">+ Simpan</button>
+                </div>
+            </article>
+
+          
+            <article class="movie-card romansa animasi cozy">
+                <div class="poster grad-3">
+                    <img src="Your Name.jpg" alt="Your Name">
+                </div>
+                <div class="card-body">
+                    <h4 class="movie-title">Your Name</h4>
+                    <p class="movie-meta">2016 · 1j 47m</p>
+                    <span class="tag tag-sage">Romance</span> <span class="tag tag-sage">Animation</span> 
+                    <div class="rating">⭐⭐⭐⭐⭐</div>
+                    <button class="btn-simpan">+ Simpan</button>
+                </div>
+            </article>
+
+         
+            <article class="movie-card keluarga">
+                <div class="poster grad-4">
+                   <img src="spidermanbrandnewday.jpg" alt="Spiderman : Brand New Day">
+                </div>
+                <div class="card-body">
+                    <h4 class="movie-title">Spiderman : Brand New Day</h4>
+                    <p class="movie-meta">2026 · 2j 25m</p>
+                    <span class="tag tag-sage">Action</span> <span class="tag tag-sage">Adventure</span>
+                    <div class="rating">⭐⭐⭐⭐⭐</div>
+                    <button class="btn-simpan">+ Simpan</button>
+                </div>
+            </article>
+
+           
+            <article class="movie-card">
+                <div class="poster grad-5">
+                    <img src="streetfighter.jpeg" alt="Street Fighter">
+                </div>
+                <div class="card-body">
+                    <h4 class="movie-title">Street Fighter</h4>
+                    <p class="movie-meta">2026 · 1j 52m</p>
+                    <span class="tag tag-sage">Action</span> <span class="tag tag-sage">Adventure</span>
+                    <div class="rating">⭐⭐⭐⭐</div>
+                    <button class="btn-simpan">+ Simpan</button>
+                </div>
+            </article>
+
+         
+            <article class="movie-card komedi keluarga">
+                <div class="poster grad-6">
+                    <img src="jumanjithenextlevel.jpg" alt="Jumanji : The Next Level">
+                </div>
+                <div class="card-body">
+                    <h4 class="movie-title">Jumanji : The Next Level</h4>
+                    <p class="movie-meta">2019 · 2j 03m</p>
+                    <span class="tag tag-sage">Comedy</span> <span class="tag tag-sage">Adventure</span>
+                    <div class="rating">⭐⭐⭐⭐⭐</div>
+                    <button class="btn-simpan">+ Simpan</button>
+                </div>
+            </article>
+
+            
+            <article class="movie-card romansa">
+                <div class="poster grad-7">
+                    <img src="thetwilightsagabreakingdawn.jpg" alt="The Twilight Saga: Breaking Dawn">
+                </div>
+                <div class="card-body">
+                    <h4 class="movie-title">The Twilight Saga: Breaking Dawn Part 2</h4>
+                    <p class="movie-meta">2012 · 1j 57m</p>
+                    <span class="tag tag-sage">Romance</span> <span class="tag tag-sage">Drama</span>
+                    <div class="rating">⭐⭐⭐⭐⭐</div>
+                    <button class="btn-simpan">+ Simpan</button>
+                </div>
+            </article>
+
+            
+            <article class="movie-card misteri">
+                <div class="poster grad-8">
+                    <img src="Scream7.jpg" alt="Scream 7">
+                </div>
+                <div class="card-body">
+                    <h4 class="movie-title">Scream 7</h4>
+                    <p class="movie-meta">2026 · 1j 54m</p>
+                    <span class="tag tag-sage">Horror</span> <span class="tag tag-sage">Thriller</span>
+                    <div class="rating">⭐⭐⭐⭐</div>
+                    <button class="btn-simpan">+ Simpan</button>
+                </div>
+            </article>
+        </main>
+        
+        <footer class="footer">
+            <p><strong>PIP!</strong> · dibuat dengan 🍓 dan secangkir teh</p>
+        </footer>
+    </div>
+
+    
+    <script>
+        const toggleBtn = document.getElementById('theme-toggle');
+        const htmlEl = document.documentElement;
+
+        // Cek tema tersimpan di localStorage
+        const savedTheme = localStorage.getItem('pip-theme');
+        if (savedTheme === 'dark') {
+            htmlEl.setAttribute('data-theme', 'dark');
+            toggleBtn.textContent = '☀️';
+        }
+
+        toggleBtn.addEventListener('click', () => {
+            const isDark = htmlEl.getAttribute('data-theme') === 'dark';
+            if (isDark) {
+                htmlEl.removeAttribute('data-theme');
+                toggleBtn.textContent = '🌙';
+                localStorage.setItem('pip-theme', 'light');
+            } else {
+                htmlEl.setAttribute('data-theme', 'dark');
+                toggleBtn.textContent = '☀️';
+                localStorage.setItem('pip-theme', 'dark');
+            }
+        });
+    </script>
+
+</body>
+</html>
