@@ -31,6 +31,7 @@
     <symbol id="i-sparkle" viewBox="0 0 24 24"><path d="M12 3l2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2z"/></symbol>
     <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></symbol>
     <symbol id="i-book" viewBox="0 0 24 24"><path d="M3 5l6-2 6 2 6-2v16l-6 2-6-2-6 2zM9 3v16M15 5v16"/></symbol>
+    <symbol id="i-card" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></symbol>
   </svg>
 
   <div class="app">
@@ -39,10 +40,10 @@
       <div class="brand">PIP!</div>
 
       <nav class="nav" aria-label="Main">
-        <a href="#" aria-current="page"><svg class="icon"><use href="#i-home"/></svg><span>Home</span></a>
-        <a href="#"><svg class="icon"><use href="#i-browse"/></svg><span>Browse</span></a>
-        <a href="#"><svg class="icon"><use href="#i-list"/></svg><span>Watchlist</span></a>
-        <a href="#"><svg class="icon"><use href="#i-user"/></svg><span>Profile</span></a>
+        <a href="index.html" aria-current="page"><svg class="icon"><use href="#i-home"/>Home</svg><span>Home</span></a>
+        <a href="Explore.html"><svg class="icon"><use href="#i-browse"/></svg><span>Browse</span></a>
+        <a href="payment.html"><svg class="icon"><use href="#i-card"/></svg><span>Payment</span></a>
+        <a href="profil.html"><svg class="icon"><use href="#i-user"/></svg><span>Profile</span></a>
       </nav>
 
       <div class="sidebar-foot">
@@ -106,32 +107,39 @@
           </div>
           <div class="posters-wrap">
             <div class="posters" id="next-row">
+
+
               <!-- Tambahkan gambar poster lewat style="--img:url('posters/nama.jpg')" -->
-              <article class="poster p1">
+              <article class="poster p1" style="--img:url('assets/laut.png')">
                 <span class="rating"><svg class="icon icon-xs"><use href="#i-star"/></svg>7.8</span>
                 <h3>Laut<br>Bercerita</h3>
-                <a class="play" href="#" aria-label="Play Before Sunset"><svg class="icon icon-sm"><use href="#i-play"/></svg></a>
+                <a class="play" href="bowse.html" aria-label="Play Before Sunset"><svg class="icon icon-sm"><use href="#i-play"/></svg></a>
               </article>
-              <article class="poster p2">
+
+              <article class="poster p2" style="--img:url('assets/siksa.png')">
                 <span class="rating"><svg class="icon icon-xs"><use href="#i-star"/></svg>8.6</span>
                 <h3>Siksa<br>Kubur</h3>
                 <a class="play" href="#" aria-label="Play Spirited Away"><svg class="icon icon-sm"><use href="#i-play"/></svg></a>
               </article>
-              <article class="poster p3">
+              
+              <article class="poster p3" style="--img:url('assets/rebirth.png')">
                 <span class="rating"><svg class="icon icon-xs"><use href="#i-star"/></svg>8.7</span>
                 <h3>Jurassic World<br>Rebirth</h3>
                 <a class="play" href="#" aria-label="Play Interstellar"><svg class="icon icon-sm"><use href="#i-play"/></svg></a>
               </article>
-              <article class="poster p4">
+              
+              <article class="poster p4" style="--img:url('assets/kuyank.png')">
                 <span class="rating"><svg class="icon icon-xs"><use href="#i-star"/></svg>8.9</span>
                 <h3>Kuyank</h3>
                 <a class="play" href="#" aria-label="Play La La Land"><svg class="icon icon-sm"><use href="#i-play"/></svg></a>
               </article>
-              <article class="poster p5">
+              
+              <article class="poster p5" style="--img:url('assets/jumbo.png')">
                 <span class="rating"><svg class="icon icon-xs"><use href="#i-star"/></svg>7.8</span>
                 <h3>Jumbo</h3>
                 <a class="play" href="#" aria-label="Play Past Lives"><svg class="icon icon-sm"><use href="#i-play"/></svg></a>
               </article>
+
             </div>
             <button class="arrow arrow-light" type="button" id="next-btn" aria-label="Scroll right"><svg class="icon"><use href="#i-right"/></svg></button>
           </div>
@@ -140,16 +148,16 @@
         <aside class="journal" aria-labelledby="journal-title">
           <div class="journal-head">
             <svg class="icon"><use href="#i-list"/></svg>
-            <h2 id="journal-title">Your Watchlist</h2>
+            <h2 id="journal-title">Our Recommendation</h2>
             <a class="link-small" href="#">See All <svg class="icon icon-xs"><use href="#i-arrow"/></svg></a>
           </div>
-          <article class="journal-entry">
+          <article class="journal-entry" style="--img:url(assets/juki.png)">
             <div class="journal-thumb"></div>
             <div class="journal-body">
               <h3>Si Juki The Movie;<br>Harta Pulau Monyet</h3>
               <div class="stars" aria-label="4 out of 5 stars"><span>&#9733;&#9733;&#9733;&#9733;</span><span class="off">&#9733;</span></div>
               <p>It feels lively and silly, filled with slapstick humor and random jokes as Juki and his family stumble through danger. &#9825;</p>
-              <time datetime="2024-11-12">Nov 12, 2024</time>
+              <time datetime="1945-08-17">Aug 17, 1945</time>
             </div>
           </article>
         </aside>
@@ -162,10 +170,10 @@
           <span class="line"></span>
         </div>
         <div class="tonight-grid">
-          <article class="tcard t1"><span class="rating"><svg class="icon icon-xs"><use href="#i-star"/></svg>8.4</span><h3>Jumanji</h3></article>
-          <article class="tcard t2"><span class="rating"><svg class="icon icon-xs"><use href="#i-star"/></svg>7.9</span><h3>Pengepungan di<br>Bukit Duri</h3></article>
-          <article class="tcard t3"><span class="rating"><svg class="icon icon-xs"><use href="#i-star"/></svg>8.1</span><h3>The King of<br>The Kings</h3></article>
-          <article class="tcard t4"><span class="rating"><svg class="icon icon-xs"><use href="#i-star"/></svg>8.3</span><h3>Daniel and the<br>Fiery Furnace</h3></article>
+          <article class="tcard t1" style="--img:url('assets/jumanji.png')"><span class="rating"><svg class="icon icon-xs"><use href="#i-star"/></svg>8.4</span><h3>Jumanji</h3></article>
+          <article class="tcard t2" style="--img:url('assets/pengepungan.png')"><span class="rating"><svg class="icon icon-xs"><use href="#i-star"/></svg>7.9</span><h3>Pengepungan di<br>Bukit Duri</h3></article>
+          <article class="tcard t3" style="--img:url('assets/thekings.png')"><span class="rating"><svg class="icon icon-xs"><use href="#i-star"/></svg>8.1</span><h3>The King of<br>The Kings</h3></article>
+          <article class="tcard t4" style="--img:url('assets/daniel.png')"><span class="rating"><svg class="icon icon-xs"><use href="#i-star"/></svg>8.3</span><h3>Daniel and the<br>Fiery Furnace</h3></article>
         </div>
       </section>
 
