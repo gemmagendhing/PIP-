@@ -471,12 +471,24 @@ body::after  { width: 320px; height: 320px; right: -150px; bottom: -250px; backg
   .app { grid-template-columns: minmax(0, 1fr); }
   .sidebar {
     position: fixed; top: auto; bottom: 0; left: 0; right: 0;
-    height: auto; flex-direction: row;
+    height: auto; flex-direction: row; align-items: center; gap: 6px;
     padding: 8px 12px;
     border-radius: 20px 20px 0 0;
   }
-  .brand, .sidebar-foot { display: none; }
-  .nav { flex-direction: row; justify-content: space-around; width: 100%; gap: 0; }
+  .brand { display: none; }
+  .nav { flex: 1; flex-direction: row; justify-content: space-around; gap: 0; }
+  .nav a { padding: 10px 12px; }
+  .nav a span { display: none; }
+  .sidebar-foot {
+    display: flex;
+    flex-direction: row;
+    margin-top: 0;
+    padding: 0 0 0 8px;
+    border-top: 0;
+    border-left: 1px solid rgba(255, 255, 255, 0.18);
+    gap: 2px;
+  }
+  .sidebar-foot .icon-btn { width: 36px; height: 36px; }
   .main { padding: 16px 16px 96px; }
   .hero { padding: 28px 22px 70px; }
   .hero-controls { right: 16px; bottom: 16px; }
@@ -486,8 +498,6 @@ body::after  { width: 320px; height: 320px; right: -150px; bottom: -250px; backg
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; scroll-behavior: auto !important; }
 }
-
-/* ---------- Payment Page ---------- */
 
 .payment-head {
   margin-bottom: 24px;

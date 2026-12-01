@@ -1,37 +1,89 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>PIP | Home</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;1,400;1,500&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;1,400;1,500&family=Poppins:wght@400;500&display=swap"
+    rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-    <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v10a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></symbol>
-    <symbol id="i-browse" viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="13" rx="2"/><path d="M3 13h18M6 8l3-5M12 8l3-5"/></symbol>
-    <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2.5l3.1 6.2 6.9 1-5 4.8 1.2 6.9L12 18.2 5.8 21.4 7 14.5 2 9.7l6.9-1z"/></symbol>
-    <symbol id="i-bookmark" viewBox="0 0 24 24"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"/></symbol>
-    <symbol id="i-list" viewBox="0 0 24 24"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/></symbol>
-    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></symbol>
-    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-5-5"/></symbol>
-    <symbol id="i-bell" viewBox="0 0 24 24"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9M13.7 21a2 2 0 0 1-3.4 0"/></symbol>
-    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h8M18 6h2M4 12h2M12 12h8M4 18h10M20 18h0"/><circle cx="15" cy="6" r="2"/><circle cx="9" cy="12" r="2"/><circle cx="17" cy="18" r="2"/></symbol>
-    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></symbol>
-    <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z" fill="currentColor" stroke="none"/></symbol>
-    <symbol id="i-left" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></symbol>
-    <symbol id="i-right" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol>
-    <symbol id="i-down" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
-    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
-    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.8 5.6a5.5 5.5 0 0 0-7.8 0L12 6.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 22l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></symbol>
-    <symbol id="i-sparkle" viewBox="0 0 24 24"><path d="M12 3l2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2z"/></symbol>
-    <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></symbol>
-    <symbol id="i-book" viewBox="0 0 24 24"><path d="M3 5l6-2 6 2 6-2v16l-6 2-6-2-6 2zM9 3v16M15 5v16"/></symbol>
-    <symbol id="i-card" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24">
+      <path d="M3 11l9-8 9 8v10a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z" />
+    </symbol>
+    <symbol id="i-browse" viewBox="0 0 24 24">
+      <rect x="3" y="8" width="18" height="13" rx="2" />
+      <path d="M3 13h18M6 8l3-5M12 8l3-5" />
+    </symbol>
+    <symbol id="i-star" viewBox="0 0 24 24">
+      <path d="M12 2.5l3.1 6.2 6.9 1-5 4.8 1.2 6.9L12 18.2 5.8 21.4 7 14.5 2 9.7l6.9-1z" />
+    </symbol>
+    <symbol id="i-bookmark" viewBox="0 0 24 24">
+      <path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z" />
+    </symbol>
+    <symbol id="i-list" viewBox="0 0 24 24">
+      <path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01" />
+    </symbol>
+    <symbol id="i-user" viewBox="0 0 24 24">
+      <circle cx="12" cy="8" r="4" />
+      <path d="M4 21c0-4 3.6-7 8-7s8 3 8 7" />
+    </symbol>
+    <symbol id="i-search" viewBox="0 0 24 24">
+      <circle cx="11" cy="11" r="7" />
+      <path d="M21 21l-5-5" />
+    </symbol>
+    <symbol id="i-bell" viewBox="0 0 24 24">
+      <path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9M13.7 21a2 2 0 0 1-3.4 0" />
+    </symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24">
+      <path d="M4 6h8M18 6h2M4 12h2M12 12h8M4 18h10M20 18h0" />
+      <circle cx="15" cy="6" r="2" />
+      <circle cx="9" cy="12" r="2" />
+      <circle cx="17" cy="18" r="2" />
+    </symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24">
+      <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" />
+    </symbol>
+    <symbol id="i-play" viewBox="0 0 24 24">
+      <path d="M7 4l13 8-13 8z" fill="currentColor" stroke="none" />
+    </symbol>
+    <symbol id="i-left" viewBox="0 0 24 24">
+      <path d="M15 6l-6 6 6 6" />
+    </symbol>
+    <symbol id="i-right" viewBox="0 0 24 24">
+      <path d="M9 6l6 6-6 6" />
+    </symbol>
+    <symbol id="i-down" viewBox="0 0 24 24">
+      <path d="M6 9l6 6 6-6" />
+    </symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24">
+      <path d="M5 12h14M13 6l6 6-6 6" />
+    </symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24">
+      <path
+        d="M20.8 5.6a5.5 5.5 0 0 0-7.8 0L12 6.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 22l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z" />
+    </symbol>
+    <symbol id="i-sparkle" viewBox="0 0 24 24">
+      <path d="M12 3l2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2z" />
+    </symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24">
+      <path d="M13 2L4 14h7l-1 8 9-12h-7z" />
+    </symbol>
+    <symbol id="i-book" viewBox="0 0 24 24">
+      <path d="M3 5l6-2 6 2 6-2v16l-6 2-6-2-6 2zM9 3v16M15 5v16" />
+    </symbol>
+    <symbol id="i-card" viewBox="0 0 24 24">
+      <rect x="2" y="5" width="20" height="14" rx="2" />
+      <path d="M2 10h20" />
+    </symbol>
   </svg>
 
   <div class="app">
@@ -40,15 +92,27 @@
       <div class="brand">PIP!</div>
 
       <nav class="nav" aria-label="Main">
-        <a href="index.html" aria-current="page"><svg class="icon"><use href="#i-home"/>Home</svg><span>Home</span></a>
-        <a href="Explore.html"><svg class="icon"><use href="#i-browse"/></svg><span>Browse</span></a>
-        <a href="payment.html"><svg class="icon"><use href="#i-card"/></svg><span>Payment</span></a>
-        <a href="profil.html"><svg class="icon"><use href="#i-user"/></svg><span>Profile</span></a>
+        <a href="index.html" aria-current="page"><svg class="icon">
+            <use href="#i-home" />Home
+          </svg><span>Home</span></a>
+        <a href="Explore.html"><svg class="icon">
+            <use href="#i-browse" />
+          </svg><span>Browse</span></a>
+        <a href="payment.html"><svg class="icon">
+            <use href="#i-card" />
+          </svg><span>Payment</span></a>
+        <a href="Login.html"><svg class="icon">
+            <use href="#i-user" />
+          </svg><span>Login</span></a>
       </nav>
 
       <div class="sidebar-foot">
-        <button class="icon-btn" type="button" aria-label="Settings"><svg class="icon"><use href="#i-sliders"/></svg></button>
-        <button class="icon-btn" type="button" id="theme-toggle" aria-label="Toggle dark mode"><svg class="icon"><use href="#i-moon"/></svg></button>
+        <button class="icon-btn" type="button" aria-label="Settings"><svg class="icon">
+            <use href="#i-sliders" />
+          </svg></button>
+        <button class="icon-btn" type="button" id="theme-toggle" aria-label="Toggle dark mode"><svg class="icon">
+            <use href="#i-moon" />
+          </svg></button>
       </div>
     </aside>
 
@@ -57,14 +121,21 @@
       <header class="topbar">
         <form class="search" role="search" onsubmit="return false">
           <label for="q" class="sr-only">Search</label>
-          <svg class="icon"><use href="#i-search"/></svg>
+          <svg class="icon">
+            <use href="#i-search" />
+          </svg>
           <input id="q" type="search" placeholder="Search for movies, actors, or genres...">
         </form>
         <div class="topbar-right">
-          <button class="icon-btn has-dot" type="button" aria-label="Notifications"><svg class="icon"><use href="#i-bell"/></svg></button>
+          <button class="icon-btn has-dot" type="button" aria-label="Notifications"><svg class="icon">
+              <use href="#i-bell" />
+            </svg></button>
           <button class="avatar-btn" type="button" aria-label="Account menu">
-            <span class="avatar">P</span>
-            <svg class="icon icon-sm"><use href="#i-down"/></svg>
+            <a href="profil.html" <span class="avatar">🍿</span></a>
+
+            <svg class="icon icon-sm">
+              <use href="#i-down" />
+            </svg>
           </button>
         </div>
       </header>
@@ -72,15 +143,25 @@
       <section class="hero" aria-label="Recommendation">
         <span class="pill-featured"><i></i>Recommendation</span>
         <h1>Sumala</h1>
-        <p class="tagline">Desperate to have a child, a woman makes a secret pact with the devil and gives birth to twins<br>one human, Kumala, and one demonic, Sumala</p>
+        <p class="tagline">Desperate to have a child, a woman makes a secret pact with the devil and gives birth to
+          twins<br>one human, Kumala, and one demonic, Sumala</p>
         <div class="hero-actions">
-          <a class="btn-watch" href="#"><svg class="icon icon-sm"><use href="#i-play"/></svg>Watch Now</a>
-          <button class="btn-round" type="button" aria-label="Save to watchlist"><svg class="icon"><use href="#i-bookmark"/></svg></button>
+          <a class="btn-watch" href="detailfilm/FilmSumala.html"><svg class="icon icon-sm">
+              <use href="#i-play" />
+            </svg>Watch Now</a>
+          <button class="btn-round" type="button" aria-label="Save to watchlist"><svg class="icon">
+              <use href="#i-bookmark" />
+            </svg></button>
         </div>
         <div class="hero-controls">
-          <div class="dots" aria-hidden="true"><span class="on"></span><span class="on"></span><span></span><span></span></div>
-          <button class="arrow" type="button" aria-label="Previous"><svg class="icon"><use href="#i-left"/></svg></button>
-          <button class="arrow" type="button" aria-label="Next"><svg class="icon"><use href="#i-right"/></svg></button>
+          <div class="dots" aria-hidden="true"><span class="on"></span><span
+              class="on"></span><span></span><span></span></div>
+          <button class="arrow" type="button" aria-label="Previous"><svg class="icon">
+              <use href="#i-left" />
+            </svg></button>
+          <button class="arrow" type="button" aria-label="Next"><svg class="icon">
+              <use href="#i-right" />
+            </svg></button>
         </div>
       </section>
 
@@ -88,14 +169,26 @@
         <div class="section-head">
           <h2 id="mood-title">Categories</h2>
           <span class="line"></span>
-          <a class="link-more" href="#">Explore More <svg class="icon icon-sm"><use href="#i-arrow"/></svg></a>
+          <a class="link-more" href="#">Explore More <svg class="icon icon-sm">
+              <use href="#i-arrow" />
+            </svg></a>
         </div>
         <div class="moods">
-          <button class="chip chip-primary" type="button"><svg class="icon"><use href="#i-browse"/></svg><span>Horror</span></button>
-          <button class="chip chip-pink" type="button"><svg class="icon"><use href="#i-heart"/></svg>Romantic</button>
-          <button class="chip chip-sage" type="button"><svg class="icon"><use href="#i-sparkle"/></svg>Comedy</button>
-          <button class="chip chip-pink" type="button"><svg class="icon"><use href="#i-bolt"/></svg>Action</button>
-          <button class="chip chip-sage" type="button"><svg class="icon"><use href="#i-book"/></svg>Adventure</button>
+          <button class="chip chip-primary" type="button"><svg class="icon">
+              <use href="#i-browse" />
+            </svg><span>Horror</span></button>
+          <button class="chip chip-pink" type="button"><svg class="icon">
+              <use href="#i-heart" />
+            </svg>Romantic</button>
+          <button class="chip chip-sage" type="button"><svg class="icon">
+              <use href="#i-sparkle" />
+            </svg>Comedy</button>
+          <button class="chip chip-pink" type="button"><svg class="icon">
+              <use href="#i-bolt" />
+            </svg>Action</button>
+          <button class="chip chip-sage" type="button"><svg class="icon">
+              <use href="#i-book" />
+            </svg>Adventure</button>
         </div>
       </section>
 
@@ -111,52 +204,80 @@
 
               <!-- Tambahkan gambar poster lewat style="--img:url('posters/nama.jpg')" -->
               <article class="poster p1" style="--img:url('assets/laut.png')">
-                <span class="rating"><svg class="icon icon-xs"><use href="#i-star"/></svg>7.8</span>
+                <span class="rating"><svg class="icon icon-xs">
+                    <use href="#i-star" />
+                  </svg>7.8</span>
                 <h3>Laut<br>Bercerita</h3>
-                <a class="play" href="bowse.html" aria-label="Play Before Sunset"><svg class="icon icon-sm"><use href="#i-play"/></svg></a>
+                <a class="play" href="detailfilm/Filmlaut.html" aria-label="Play Before Sunset"><svg class="icon icon-sm">
+                    <use href="#i-play" />
+                  </svg></a>
               </article>
 
               <article class="poster p2" style="--img:url('assets/siksa.png')">
-                <span class="rating"><svg class="icon icon-xs"><use href="#i-star"/></svg>8.6</span>
+                <span class="rating"><svg class="icon icon-xs">
+                    <use href="#i-star" />
+                  </svg>8.6</span>
                 <h3>Siksa<br>Kubur</h3>
-                <a class="play" href="#" aria-label="Play Spirited Away"><svg class="icon icon-sm"><use href="#i-play"/></svg></a>
+                <a class="play" href="detailfilm/FilmSiksa.html" aria-label="Play Spirited Away"><svg class="icon icon-sm">
+                    <use href="#i-play" />
+                  </svg></a>
               </article>
-              
+
               <article class="poster p3" style="--img:url('assets/rebirth.png')">
-                <span class="rating"><svg class="icon icon-xs"><use href="#i-star"/></svg>8.7</span>
+                <span class="rating"><svg class="icon icon-xs">
+                    <use href="#i-star" />
+                  </svg>8.7</span>
                 <h3>Jurassic World<br>Rebirth</h3>
-                <a class="play" href="#" aria-label="Play Interstellar"><svg class="icon icon-sm"><use href="#i-play"/></svg></a>
+                <a class="play" href="detailfilm/FilmJurassic.html" aria-label="Play Interstellar"><svg class="icon icon-sm">
+                    <use href="#i-play" />
+                  </svg></a>
               </article>
-              
+
               <article class="poster p4" style="--img:url('assets/kuyank.png')">
-                <span class="rating"><svg class="icon icon-xs"><use href="#i-star"/></svg>8.9</span>
+                <span class="rating"><svg class="icon icon-xs">
+                    <use href="#i-star" />
+                  </svg>8.9</span>
                 <h3>Kuyank</h3>
-                <a class="play" href="#" aria-label="Play La La Land"><svg class="icon icon-sm"><use href="#i-play"/></svg></a>
+                <a class="play" href="detailfilm/FilmKuyank.html" aria-label="Play La La Land"><svg class="icon icon-sm">
+                    <use href="#i-play" />
+                  </svg></a>
               </article>
-              
+
               <article class="poster p5" style="--img:url('assets/jumbo.png')">
-                <span class="rating"><svg class="icon icon-xs"><use href="#i-star"/></svg>7.8</span>
+                <span class="rating"><svg class="icon icon-xs">
+                    <use href="#i-star" />
+                  </svg>7.8</span>
                 <h3>Jumbo</h3>
-                <a class="play" href="#" aria-label="Play Past Lives"><svg class="icon icon-sm"><use href="#i-play"/></svg></a>
+                <a class="play" href="detailfilm/FilmJumbo.html" aria-label="Play Past Lives"><svg class="icon icon-sm">
+                    <use href="#i-play" />
+                  </svg></a>
               </article>
 
             </div>
-            <button class="arrow arrow-light" type="button" id="next-btn" aria-label="Scroll right"><svg class="icon"><use href="#i-right"/></svg></button>
+            <button class="arrow arrow-light" type="button" id="next-btn" aria-label="Scroll right"><svg class="icon">
+                <use href="#i-right" />
+              </svg></button>
           </div>
         </section>
 
         <aside class="journal" aria-labelledby="journal-title">
           <div class="journal-head">
-            <svg class="icon"><use href="#i-list"/></svg>
+            <svg class="icon">
+              <use href="#i-list" />
+            </svg>
             <h2 id="journal-title">Our Recommendation</h2>
-            <a class="link-small" href="#">See All <svg class="icon icon-xs"><use href="#i-arrow"/></svg></a>
+            <a class="link-small" href="#">See All <svg class="icon icon-xs">
+                <use href="#i-arrow" />
+              </svg></a>
           </div>
           <article class="journal-entry" style="--img:url(assets/juki.png)">
             <div class="journal-thumb"></div>
             <div class="journal-body">
               <h3>Si Juki The Movie;<br>Harta Pulau Monyet</h3>
-              <div class="stars" aria-label="4 out of 5 stars"><span>&#9733;&#9733;&#9733;&#9733;</span><span class="off">&#9733;</span></div>
-              <p>It feels lively and silly, filled with slapstick humor and random jokes as Juki and his family stumble through danger. &#9825;</p>
+              <div class="stars" aria-label="4 out of 5 stars"><span>&#9733;&#9733;&#9733;&#9733;</span><span
+                  class="off">&#9733;</span></div>
+              <p>It feels lively and silly, filled with slapstick humor and random jokes as Juki and his family stumble
+                through danger. &#9825;</p>
               <time datetime="1945-08-17">Aug 17, 1945</time>
             </div>
           </article>
@@ -170,10 +291,31 @@
           <span class="line"></span>
         </div>
         <div class="tonight-grid">
-          <article class="tcard t1" style="--img:url('assets/jumanji.png')"><span class="rating"><svg class="icon icon-xs"><use href="#i-star"/></svg>8.4</span><h3>Jumanji</h3></article>
-          <article class="tcard t2" style="--img:url('assets/pengepungan.png')"><span class="rating"><svg class="icon icon-xs"><use href="#i-star"/></svg>7.9</span><h3>Pengepungan di<br>Bukit Duri</h3></article>
-          <article class="tcard t3" style="--img:url('assets/thekings.png')"><span class="rating"><svg class="icon icon-xs"><use href="#i-star"/></svg>8.1</span><h3>The King of<br>The Kings</h3></article>
-          <article class="tcard t4" style="--img:url('assets/daniel.png')"><span class="rating"><svg class="icon icon-xs"><use href="#i-star"/></svg>8.3</span><h3>Daniel and the<br>Fiery Furnace</h3></article>
+          <article class="tcard t1" style="--img:url('assets/jumanji.png')"><span class="rating"><svg
+                class="icon icon-xs">
+                <use href="#i-star" />
+              </svg>8.4</span>
+            <h3>Jumanji</h3>
+          </article>
+         
+          <article class="tcard t2" style="--img:url('assets/pengepungan.png')"><span class="rating"><svg
+                class="icon icon-xs">
+                <use href="#i-star" />
+              </svg>7.9</span>
+            <h3>Pengepungan di<br>Bukit Duri</h3>
+          </article>
+          <article class="tcard t3" style="--img:url('assets/thekings.png')"><span class="rating"><svg
+                class="icon icon-xs">
+                <use href="#i-star" />
+              </svg>8.1</span>
+            <h3>The King of<br>The Kings</h3>
+          </article>
+          <article class="tcard t4" style="--img:url('assets/daniel.png')"><span class="rating"><svg
+                class="icon icon-xs">
+                <use href="#i-star" />
+              </svg>8.3</span>
+            <h3>Daniel and the<br>Fiery Furnace</h3>
+          </article>
         </div>
       </section>
 
@@ -186,14 +328,14 @@
       try {
         var saved = localStorage.getItem('pip-theme');
         if (saved) root.setAttribute('data-theme', saved);
-      } catch (e) {}
+      } catch (e) { }
 
       document.getElementById('theme-toggle').addEventListener('click', function () {
         var current = root.getAttribute('data-theme');
         var isDark = current === 'dark' || (!current && matchMedia('(prefers-color-scheme: dark)').matches);
         var next = isDark ? 'light' : 'dark';
         root.setAttribute('data-theme', next);
-        try { localStorage.setItem('pip-theme', next); } catch (e) {}
+        try { localStorage.setItem('pip-theme', next); } catch (e) { }
       });
 
       var row = document.getElementById('next-row');
@@ -203,4 +345,5 @@
     })();
   </script>
 </body>
+
 </html>

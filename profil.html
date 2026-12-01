@@ -1,95 +1,211 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Profil - PIP!</title>
+  <title>Profile - PIP!</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,400;1,500&family=Poppins:wght@400;500;600&display=swap"
+    rel="stylesheet">
   <link rel="stylesheet" href="profil.css">
 </head>
+
 <body>
 
-  <input type="checkbox" id="mode">
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-home" viewBox="0 0 24 24">
+      <path d="M3 11l9-8 9 8v10a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z" />
+    </symbol>
+    <symbol id="i-browse" viewBox="0 0 24 24">
+      <rect x="3" y="8" width="18" height="13" rx="2" />
+      <path d="M3 13h18M6 8l3-5M12 8l3-5" />
+    </symbol>
+    <symbol id="i-card" viewBox="0 0 24 24">
+      <rect x="2" y="5" width="20" height="14" rx="2" />
+      <path d="M2 10h20" />
+    </symbol>
+    <symbol id="i-user" viewBox="0 0 24 24">
+      <circle cx="12" cy="8" r="4" />
+      <path d="M4 21c0-4 3.6-7 8-7s8 3 8 7" />
+    </symbol>
+    <symbol id="i-search" viewBox="0 0 24 24">
+      <circle cx="11" cy="11" r="7" />
+      <path d="M21 21l-5-5" />
+    </symbol>
+    <symbol id="i-bell" viewBox="0 0 24 24">
+      <path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9M13.7 21a2 2 0 0 1-3.4 0" />
+    </symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24">
+      <path d="M4 6h8M18 6h2M4 12h2M12 12h8M4 18h10M20 18h0" />
+      <circle cx="15" cy="6" r="2" />
+      <circle cx="9" cy="12" r="2" />
+      <circle cx="17" cy="18" r="2" />
+    </symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24">
+      <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" />
+    </symbol>
+    <symbol id="i-down" viewBox="0 0 24 24">
+      <path d="M6 9l6 6 6-6" />
+    </symbol>
+  </svg>
 
-  <aside>
-    <h1>🍿 PIP<span>!</span></h1>
-    <nav>
-      <a href="beranda.html">🏠 Beranda</a>
-      <a href="#">🧭 Jelajahi</a>
-      <a href="#">🔖 Watching List</a>
-      <a href="#">📓 My Journal</a>
-      <a href="#" class="aktif">👤 Profil</a>
-    </nav>
-    <label for="mode" class="mode"><span class="t-terang">🌙 Mode gelap</span><span class="t-gelap">☀️ Mode terang</span></label>
-  </aside>
+  <div class="app">
 
-  <main>
-    <section class="profil">
-      <p class="avatar">🍿</p>
-      <article>
-        <h1>Gemma</h1>
-        <p class="user">@gemma.cozy · bergabung November 2026</p>
-        <p>Pencinta film hangat, teh manis, dan hujan di sore hari. ☔</p>
-        <ul class="stat">
-          <li><strong>48</strong>Film ditonton</li>
-          <li><strong>12</strong>Di watch list</li>
-          <li><strong>31</strong>Catatan jurnal</li>
-          <li><strong>4.3</strong>Rata-rata rating</li>
-        </ul>
-      </article>
-      <a href="#" class="tombol">Edit profil</a>
-    </section>
+    <aside class="sidebar">
+      <div class="brand">PIP!</div>
 
-    <div class="dua">
-      <section>
-        <h2>Genre favoritku 🎬</h2>
-        <p class="genre">Cozy <progress value="90" max="100"></progress> 90%</p>
-        <p class="genre">Romansa <progress value="72" max="100"></progress> 72%</p>
-        <p class="genre">Animasi <progress value="58" max="100"></progress> 58%</p>
-        <p class="genre">Misteri <progress value="35" max="100"></progress> 35%</p>
-        <p class="genre">Komedi <progress value="48" max="100"></progress> 48%</p>
-      </section>
+      <nav class="nav" aria-label="Main">
+        <a href="index.html">
+          <svg class="icon"><use href="#i-home" /></svg>
+          <span>Home</span>
+        </a>
+        <a href="Explore.html">
+          <svg class="icon"><use href="#i-browse" /></svg>
+          <span>Browse</span>
+        </a>
+        <a href="payment.html">
+          <svg class="icon"><use href="#i-card" /></svg>
+          <span>Payment</span>
+        </a>
+        <a href="Login.html">
+          <svg class="icon"><use href="#i-user" /></svg>
+          <span>Login</span>
+        </a>
+      </nav>
 
-      <section>
-        <h2>Lencanaku 🏅</h2>
-        <ul class="chip">
-          <li>🍿 Penikmat Pemula</li>
-          <li>📓 Rajin Menulis</li>
-          <li>🌙 Penonton Malam</li>
-          <li>☕ Ratu Cozy</li>
-        </ul>
-        <h3>Tentang aku</h3>
-        <p class="kecil">Lagi nyari film yang bikin hati hangat. Kalau ada rekomendasi, kabarin ya!</p>
-      </section>
-    </div>
-
-    <section>
-      <h2>Terakhir kutonton 🎞️</h2>
-      <div class="film">
-        <article>
-          <p class="poster f1">Spiderman</p>
-          <p class="rating">🍿🍿🍿🍿🍿</p>
-        </article>
-        <article>
-          <p class="poster f2">Transformers</p>
-          <p class="rating">🍿🍿🍿🍿<span class="pudar">🍿</span></p>
-        </article>
-        <article>
-          <p class="poster f3">PELRKRPRPR</p>
-          <p class="rating">🍿🍿🍿🍿🍿</p>
-        </article>
-        <article>
-          <p class="poster f4">Sepeda Biru</p>
-          <p class="rating">🍿🍿🍿🍿<span class="pudar">🍿</span></p>
-        </article>
+      <div class="sidebar-foot">
+        <button class="icon-btn" type="button" aria-label="Settings">
+          <svg class="icon"><use href="#i-sliders" /></svg>
+        </button>
+        <button class="icon-btn" type="button" id="theme-toggle" aria-label="Toggle dark mode">
+          <svg class="icon"><use href="#i-moon" /></svg>
+        </button>
       </div>
-    </section>
+    </aside>
 
-    <a href="login.html" class="keluar">Keluar</a>
+    <main class="main">
 
-    <footer>
-      <p>PIP! · dibuat dengan 🍿 dan secangkir teh</p>
-    </footer>
-  </main>
+      <header class="topbar">
+        <form class="search" role="search" onsubmit="return false">
+          <label for="q" class="sr-only">Search</label>
+          <svg class="icon"><use href="#i-search" /></svg>
+          <input id="q" type="search" placeholder="Search for movies, actors, or genres...">
+        </form>
+        <div class="topbar-right">
+          <button class="icon-btn has-dot" type="button" aria-label="Notifications">
+            <svg class="icon"><use href="#i-bell" /></svg>
+          </button>
+          <a class="avatar-btn" href="profil.html" aria-label="Account menu">
+            <span class="avatar">🍿</span>
+            <svg class="icon icon-sm"><use href="#i-down" /></svg>
+          </a>
+        </div>
+      </header>
+
+      <section class="profil">
+        <p class="avatar-lg">🍿</p>
+        <article class="profil-info">
+          <h1>Gemma</h1>
+          <p class="user">@gemma.cozy · joined November 2026</p>
+          <p class="bio">Lover of warm movies, sweet tea, and rainy afternoons. ☔</p>
+          <ul class="stat">
+            <li><strong>48</strong><span>Movies watched</span></li>
+            <li><strong>12</strong><span>On watchlist</span></li>
+          </ul>
+        </article>
+        <a href="#" class="tombol">Edit profile</a>
+      </section>
+
+      <div class="dua">
+        <section class="panel">
+          <h2>My favorite genres 🎬</h2>
+          <div class="genre">
+            <div class="genre-top"><span>Cozy</span><span>90%</span></div>
+            <progress value="90" max="100"></progress>
+          </div>
+          <div class="genre">
+            <div class="genre-top"><span>Romance</span><span>72%</span></div>
+            <progress value="72" max="100"></progress>
+          </div>
+          <div class="genre">
+            <div class="genre-top"><span>Animation</span><span>58%</span></div>
+            <progress value="58" max="100"></progress>
+          </div>
+          <div class="genre">
+            <div class="genre-top"><span>Mystery</span><span>35%</span></div>
+            <progress value="35" max="100"></progress>
+          </div>
+          <div class="genre">
+            <div class="genre-top"><span>Comedy</span><span>48%</span></div>
+            <progress value="48" max="100"></progress>
+          </div>
+        </section>
+
+        <section class="panel">
+          <h2>My badges 🏅</h2>
+          <ul class="chip">
+            <li>🍿 Beginner Viewer</li>
+            <li>🌙 Night Owl</li>
+            <li>☕ Cozy Queen</li>
+          </ul>
+          <h3>About me</h3>
+          <p class="kecil">Looking for movies that warm the heart. If you have any recommendations, let me know!</p>
+        </section>
+      </div>
+
+      <section class="panel panel-wide">
+  <h2>Recently watched 🎞️</h2>
+  <div class="film">
+    <article class="film-item">
+      <p class="poster f1" style="--img:url('assets/trolls.png')">Trolls</p>
+      <p class="rating">★★★★★</p>
+    </article>
+
+    <article class="film-item">
+      <p class="poster f2" style="--img:url('assets/insideout2.png')">Inside Out 2</p>
+      <p class="rating">★★★★<span class="pudar">★</span></p>
+    </article>
+
+    <article class="film-item">
+      <p class="poster f3" style="--img:url('assets/elemental.png')">Elemental</p>
+      <p class="rating">★★★★★</p>
+    </article>
+
+    <article class="film-item">
+      <p class="poster f4" style="--img:url('assets/zootopia2.png')">Zootopia 2</p>
+      <p class="rating">★★★★<span class="pudar">★</span></p>
+    </article>
+  </div>
+</section>
+
+      <div class="profil-actions">
+        <a href="login.html" class="keluar">Log out</a>
+      </div>
+
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      var root = document.documentElement;
+      try {
+        var saved = localStorage.getItem('pip-theme');
+        if (saved) root.setAttribute('data-theme', saved);
+      } catch (e) {}
+
+      document.getElementById('theme-toggle').addEventListener('click', function () {
+        var current = root.getAttribute('data-theme');
+        var isDark = current === 'dark' || (!current && matchMedia('(prefers-color-scheme: dark)').matches);
+        var next = isDark ? 'light' : 'dark';
+        root.setAttribute('data-theme', next);
+        try { localStorage.setItem('pip-theme', next); } catch (e) {}
+      });
+    })();
+  </script>
 
 </body>
+
 </html>

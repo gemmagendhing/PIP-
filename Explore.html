@@ -1,224 +1,338 @@
 <!DOCTYPE html>
 <html lang="id">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PIP! - Jelajahi Film</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="Explore.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PIP! - Jelajahi Film</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,400;1,500&family=Poppins:wght@400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="Explore.css">
 </head>
+
 <body>
 
-    <div class="container">
-       
-        <header class="navbar">
-            <a href="#" class="logo">
-                <span class="logo-icon"></span> PIP!
-            </a>
-            <nav class="nav-links">
-                <a href="#">Beranda</a>
-                <a href="#" class="active">Jelajahi</a>
-                <a href="#">Watching List</a>
-                <a href="#">My Journal</a>
-            </nav>
-            <div class="nav-actions">
-              
-                <button id="theme-toggle" class="theme-btn" title="Ganti Tema" aria-label="Ganti Tema">
-                    🌙
-                </button>
-                <div class="profile-badge">🍓</div>
-            </div>
-        </header>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-home" viewBox="0 0 24 24">
+      <path d="M3 11l9-8 9 8v10a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z" />
+    </symbol>
+    <symbol id="i-browse" viewBox="0 0 24 24">
+      <rect x="3" y="8" width="18" height="13" rx="2" />
+      <path d="M3 13h18M6 8l3-5M12 8l3-5" />
+    </symbol>
+    <symbol id="i-card" viewBox="0 0 24 24">
+      <rect x="2" y="5" width="20" height="14" rx="2" />
+      <path d="M2 10h20" />
+    </symbol>
+    <symbol id="i-user" viewBox="0 0 24 24">
+      <circle cx="12" cy="8" r="4" />
+      <path d="M4 21c0-4 3.6-7 8-7s8 3 8 7" />
+    </symbol>
+    <symbol id="i-search" viewBox="0 0 24 24">
+      <circle cx="11" cy="11" r="7" />
+      <path d="M21 21l-5-5" />
+    </symbol>
+    <symbol id="i-bell" viewBox="0 0 24 24">
+      <path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9M13.7 21a2 2 0 0 1-3.4 0" />
+    </symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24">
+      <path d="M4 6h8M18 6h2M4 12h2M12 12h8M4 18h10M20 18h0" />
+      <circle cx="15" cy="6" r="2" />
+      <circle cx="9" cy="12" r="2" />
+      <circle cx="17" cy="18" r="2" />
+    </symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24">
+      <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" />
+    </symbol>
+    <symbol id="i-down" viewBox="0 0 24 24">
+      <path d="M6 9l6 6 6-6" />
+    </symbol>
+  </svg>
 
-      
-        <section class="hero-section">
-            <h1>Jelajahi film <span class="search-emoji">🔍</span></h1>
-            <p>Cari yang pas sama suasana hatimu hari ini.</p>
-        </section>
+  <div class="app">
 
-     
-        <section class="search-container">
-            <div class="search-box">
-                <span class="search-icon">🔍</span>
-                <input type="text" placeholder="Cari judul, aktor, atau suasana...">
-                <button type="button" class="btn-cari">Cari</button>
-            </div>
-        
-        <input type="radio" name="genre-filter" id="filter-semua" checked hidden>
-        <input type="radio" name="genre-filter" id="filter-cozy" hidden>
-        <input type="radio" name="genre-filter" id="filter-romansa" hidden>
-        <input type="radio" name="genre-filter" id="filter-animasi" hidden>
-        <input type="radio" name="genre-filter" id="filter-misteri" hidden>
-        <input type="radio" name="genre-filter" id="filter-keluarga" hidden>
-        <input type="radio" name="genre-filter" id="filter-komedi" hidden>
-        <input type="radio" name="genre-filter" id="filter-dokumenter" hidden>
+    <aside class="sidebar">
+      <div class="brand">PIP!</div>
 
-       
-        <section class="filter-pills">
-            <label for="filter-semua" class="pill">Semua</label>
-            <label for="filter-cozy" class="pill">Cozy ☕</label>
-            <label for="filter-romansa" class="pill">Romansa 💕</label>
-            <label for="filter-animasi" class="pill">Animasi ✨</label>
-            <label for="filter-misteri" class="pill">Misteri 🗒️</label>
-            <label for="filter-keluarga" class="pill">Keluarga 🏡</label>
-            <label for="filter-komedi" class="pill">Komedi 😄</label>
-            <label for="filter-dokumenter" class="pill">Dokumenter 🌍</label>
-        </section>
+      <nav class="nav" aria-label="Main">
+        <a href="index.html">
+          <svg class="icon"><use href="#i-home" /></svg>
+          <span>Home</span>
+        </a>
+        <a href="Explore.html" aria-current="page">
+          <svg class="icon"><use href="#i-browse" /></svg>
+          <span>Browse</span>
+        </a>
+        <a href="payment.html">
+          <svg class="icon"><use href="#i-card" /></svg>
+          <span>Payment</span>
+        </a>
+        <a href="Login.html">
+          <svg class="icon"><use href="#i-user" /></svg>
+          <span>Login</span>
+        </a>
+      </nav>
 
+      <div class="sidebar-foot">
+        <button class="icon-btn" type="button" aria-label="Settings">
+          <svg class="icon"><use href="#i-sliders" /></svg>
+        </button>
+        <button class="icon-btn" type="button" id="theme-toggle" aria-label="Toggle dark mode">
+          <svg class="icon"><use href="#i-moon" /></svg>
+        </button>
+      </div>
+    </aside>
 
-        
-        <div class="section-header">
-            <h2>Semua film</h2>
-            <span class="result-count">8 hasil</span>
+    <main class="main">
+
+      <header class="topbar">
+        <form class="search search-explore" role="search" onsubmit="return false">
+          <label for="q" class="sr-only">Search</label>
+          <svg class="icon"><use href="#i-search" /></svg>
+          <input id="q" type="search" placeholder="Search for movies, actors, or genres...">
+          <button type="button" class="btn-cari" id="btn-cari">Search</button>
+        </form>
+        <div class="topbar-right">
+          <button class="icon-btn has-dot" type="button" aria-label="Notifications">
+            <svg class="icon"><use href="#i-bell" /></svg>
+          </button>
+          <a class="avatar-btn" href="profil.html" aria-label="Account menu">
+            <span class="avatar">🍿</span>
+            <svg class="icon icon-sm"><use href="#i-down" /></svg>
+          </a>
+        </div>
+      </header>
+
+      <section class="hero-section">
+        <h1>Search</h1>
+        <p>How was your mood?</p>
+      </section>
+
+      <section class="explore-content">
+
+        <div class="filter-pills" role="group" aria-label="Filter kategori">
+          <button type="button" class="pill is-active" data-filter="all">All</button>
+          <button type="button" class="pill" data-filter="cozy">Cozy</button>
+          <button type="button" class="pill" data-filter="romansa">Romantic</button>
+          <button type="button" class="pill" data-filter="animasi">Animation</button>
+          <button type="button" class="pill" data-filter="misteri">Mystery</button>
+          <button type="button" class="pill" data-filter="keluarga">Family</button>
+          <button type="button" class="pill" data-filter="komedi">Comedy</button>
+          <button type="button" class="pill" data-filter="dokumenter">Documenter</button>
         </div>
 
-       
-        <main class="movie-grid">
-            <!-- Kartu 1 -->
-            <article class="movie-card misteri">
-                <div class="poster grad-1">
-                    <img src="apocalypseZ.jpg" alt="Apocalypse Z : New World">
-                </div>
-                <div class="card-body">
-                    <h4 class="movie-title">Apocalypse Z : New World</h4>
-                    <p class="movie-meta">2024 · 1j 38m</p>
-                    <span class="tag tag-sage">Zombie Horror</span> <span class="tag tag-sage">Drama</span>
-                    <div class="rating">⭐⭐⭐⭐</div>
-                    <button class="btn-simpan">+ Simpan</button>
-                </div>
-            </article>
+        <div class="section-header">
+          <h2 id="list-title">All movie</h2>
+          <span class="result-count" id="result-count">8 results</span>
+        </div>
 
-         
-            <article class="movie-card keluarga">
-                <div class="poster grad-2">
-                    <img src="avengersdoomsday.jpeg" alt="Avengers : Doomsday">
-                </div>
-                <div class="card-body">
-                    <h4 class="movie-title">Avengers : Doomsday</h4> 
-                    <p class="movie-meta">2026 · 2j 30m</p>
-                    <span class="tag tag-sage">Action</span> <span class="tag tag-sage">Fantasy</span>
-                    <div class="rating">⭐⭐⭐⭐⭐</div>
-                    <button class="btn-simpan">+ Simpan</button>
-                </div>
-            </article>
+        <div class="movie-grid" id="movie-grid">
 
-          
-            <article class="movie-card romansa animasi cozy">
-                <div class="poster grad-3">
-                    <img src="Your Name.jpg" alt="Your Name">
-                </div>
-                <div class="card-body">
-                    <h4 class="movie-title">Your Name</h4>
-                    <p class="movie-meta">2016 · 1j 47m</p>
-                    <span class="tag tag-sage">Romance</span> <span class="tag tag-sage">Animation</span> 
-                    <div class="rating">⭐⭐⭐⭐⭐</div>
-                    <button class="btn-simpan">+ Simpan</button>
-                </div>
-            </article>
+          <article class="movie-card" data-category="misteri">
+            <div class="poster grad-1">
+              <img src="assets/apocalypseZ.jpg" alt="Apocalypse Z : New World">
+            </div>
+            <div class="card-body">
+              <h4 class="movie-title">Apocalypse Z : New World</h4>
+              <p class="movie-meta">2024 · 1h 38m</p>
+              <div class="tags">
+                <span class="tag">Zombie Horror</span>
+                <span class="tag">Drama</span>
+              </div>
+              <div class="rating">⭐⭐⭐⭐</div>
+              <button type="button" class="btn-simpan">+ Add</button>
+            </div>
+          </article>
 
-         
-            <article class="movie-card keluarga">
-                <div class="poster grad-4">
-                   <img src="spidermanbrandnewday.jpg" alt="Spiderman : Brand New Day">
-                </div>
-                <div class="card-body">
-                    <h4 class="movie-title">Spiderman : Brand New Day</h4>
-                    <p class="movie-meta">2026 · 2j 25m</p>
-                    <span class="tag tag-sage">Action</span> <span class="tag tag-sage">Adventure</span>
-                    <div class="rating">⭐⭐⭐⭐⭐</div>
-                    <button class="btn-simpan">+ Simpan</button>
-                </div>
-            </article>
+          <article class="movie-card" data-category="keluarga">
+            <div class="poster grad-2">
+              <img src="assets/avengersdoomsday.jpeg" alt="Avengers : Doomsday">
+            </div>
+            <div class="card-body">
+              <h4 class="movie-title">Avengers : Doomsday</h4>
+              <p class="movie-meta">2026 · 2h 30m</p>
+              <div class="tags">
+                <span class="tag">Action</span>
+                <span class="tag">Fantasy</span>
+              </div>
+              <div class="rating">⭐⭐⭐⭐⭐</div>
+              <button type="button" class="btn-simpan">+ Add</button>
+            </div>
+          </article>
 
-           
-            <article class="movie-card">
-                <div class="poster grad-5">
-                    <img src="streetfighter.jpeg" alt="Street Fighter">
-                </div>
-                <div class="card-body">
-                    <h4 class="movie-title">Street Fighter</h4>
-                    <p class="movie-meta">2026 · 1j 52m</p>
-                    <span class="tag tag-sage">Action</span> <span class="tag tag-sage">Adventure</span>
-                    <div class="rating">⭐⭐⭐⭐</div>
-                    <button class="btn-simpan">+ Simpan</button>
-                </div>
-            </article>
+          <article class="movie-card" data-category="romansa animasi cozy">
+            <div class="poster grad-3">
+              <img src="assets/Your Name.jpg" alt="Your Name">
+            </div>
+            <div class="card-body">
+              <h4 class="movie-title">Your Name</h4>
+              <p class="movie-meta">2016 · 1h 47m</p>
+              <div class="tags">
+                <span class="tag">Romance</span>
+                <span class="tag">Animation</span>
+              </div>
+              <div class="rating">⭐⭐⭐⭐⭐</div>
+              <button type="button" class="btn-simpan">+ Add</button>
+            </div>
+          </article>
 
-         
-            <article class="movie-card komedi keluarga">
-                <div class="poster grad-6">
-                    <img src="jumanjithenextlevel.jpg" alt="Jumanji : The Next Level">
-                </div>
-                <div class="card-body">
-                    <h4 class="movie-title">Jumanji : The Next Level</h4>
-                    <p class="movie-meta">2019 · 2j 03m</p>
-                    <span class="tag tag-sage">Comedy</span> <span class="tag tag-sage">Adventure</span>
-                    <div class="rating">⭐⭐⭐⭐⭐</div>
-                    <button class="btn-simpan">+ Simpan</button>
-                </div>
-            </article>
+          <article class="movie-card" data-category="keluarga">
+            <div class="poster grad-4">
+              <img src="assets/spidermanbrandnewday.jpg" alt="Spiderman : Brand New Day">
+            </div>
+            <div class="card-body">
+              <h4 class="movie-title">Spiderman : Brand New Day</h4>
+              <p class="movie-meta">2026 · 2h 25m</p>
+              <div class="tags">
+                <span class="tag">Action</span>
+                <span class="tag">Adventure</span>
+              </div>
+              <div class="rating">⭐⭐⭐⭐⭐</div>
+              <button type="button" class="btn-simpan">+ Add</button>
+            </div>
+          </article>
 
-            
-            <article class="movie-card romansa">
-                <div class="poster grad-7">
-                    <img src="thetwilightsagabreakingdawn.jpg" alt="The Twilight Saga: Breaking Dawn">
-                </div>
-                <div class="card-body">
-                    <h4 class="movie-title">The Twilight Saga: Breaking Dawn Part 2</h4>
-                    <p class="movie-meta">2012 · 1j 57m</p>
-                    <span class="tag tag-sage">Romance</span> <span class="tag tag-sage">Drama</span>
-                    <div class="rating">⭐⭐⭐⭐⭐</div>
-                    <button class="btn-simpan">+ Simpan</button>
-                </div>
-            </article>
+          <article class="movie-card" data-category="keluarga">
+            <div class="poster grad-5">
+              <img src="assets/streetfighter.jpeg" alt="Street Fighter">
+            </div>
+            <div class="card-body">
+              <h4 class="movie-title">Street Fighter</h4>
+              <p class="movie-meta">2026 · 1h 52m</p>
+              <div class="tags">
+                <span class="tag">Action</span>
+                <span class="tag">Adventure</span>
+              </div>
+              <div class="rating">⭐⭐⭐⭐</div>
+              <button type="button" class="btn-simpan">+ Add</button>
+            </div>
+          </article>
 
-            
-            <article class="movie-card misteri">
-                <div class="poster grad-8">
-                    <img src="Scream7.jpg" alt="Scream 7">
-                </div>
-                <div class="card-body">
-                    <h4 class="movie-title">Scream 7</h4>
-                    <p class="movie-meta">2026 · 1j 54m</p>
-                    <span class="tag tag-sage">Horror</span> <span class="tag tag-sage">Thriller</span>
-                    <div class="rating">⭐⭐⭐⭐</div>
-                    <button class="btn-simpan">+ Simpan</button>
-                </div>
-            </article>
-        </main>
-        
-        <footer class="footer">
-            <p><strong>PIP!</strong> · dibuat dengan 🍓 dan secangkir teh</p>
-        </footer>
-    </div>
+          <article class="movie-card" data-category="komedi keluarga">
+            <div class="poster grad-6">
+              <img src="assets/jumanjithenextlevel.jpg" alt="Jumanji : The Next Level">
+            </div>
+            <div class="card-body">
+              <h4 class="movie-title">Jumanji : The Next Level</h4>
+              <p class="movie-meta">2019 · 2h 03m</p>
+              <div class="tags">
+                <span class="tag">Comedy</span>
+                <span class="tag">Adventure</span>
+              </div>
+              <div class="rating">⭐⭐⭐⭐⭐</div>
+              <button type="button" class="btn-simpan">+ Add</button>
+            </div>
+          </article>
 
-    
-    <script>
-        const toggleBtn = document.getElementById('theme-toggle');
-        const htmlEl = document.documentElement;
+          <article class="movie-card" data-category="romansa">
+            <div class="poster grad-7">
+              <img src="assets/thetwilightsagabreakingdawn.jpg" alt="The Twilight Saga: Breaking Dawn">
+            </div>
+            <div class="card-body">
+              <h4 class="movie-title">The Twilight Saga: Breaking Dawn Part 2</h4>
+              <p class="movie-meta">2012 · 1h 57m</p>
+              <div class="tags">
+                <span class="tag">Romance</span>
+                <span class="tag">Drama</span>
+              </div>
+              <div class="rating">⭐⭐⭐⭐⭐</div>
+              <button type="button" class="btn-simpan">+ Add</button>
+            </div>
+          </article>
 
-        // Cek tema tersimpan di localStorage
-        const savedTheme = localStorage.getItem('pip-theme');
-        if (savedTheme === 'dark') {
-            htmlEl.setAttribute('data-theme', 'dark');
-            toggleBtn.textContent = '☀️';
-        }
+          <article class="movie-card" data-category="misteri">
+            <div class="poster grad-8">
+              <img src="assets/Scream7.jpg" alt="Scream 7">
+            </div>
+            <div class="card-body">
+              <h4 class="movie-title">Scream 7</h4>
+              <p class="movie-meta">2026 · 1h 54m</p>
+              <div class="tags">
+                <span class="tag">Horror</span>
+                <span class="tag">Thriller</span>
+              </div>
+              <div class="rating">⭐⭐⭐⭐</div>
+              <button type="button" class="btn-simpan">+ Add</button>
+            </div>
+          </article>
 
-        toggleBtn.addEventListener('click', () => {
-            const isDark = htmlEl.getAttribute('data-theme') === 'dark';
-            if (isDark) {
-                htmlEl.removeAttribute('data-theme');
-                toggleBtn.textContent = '🌙';
-                localStorage.setItem('pip-theme', 'light');
-            } else {
-                htmlEl.setAttribute('data-theme', 'dark');
-                toggleBtn.textContent = '☀️';
-                localStorage.setItem('pip-theme', 'dark');
-            }
+        </div>
+
+      </section>
+
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      var root = document.documentElement;
+      try {
+        var saved = localStorage.getItem('pip-theme');
+        if (saved) root.setAttribute('data-theme', saved);
+      } catch (e) {}
+
+      document.getElementById('theme-toggle').addEventListener('click', function () {
+        var current = root.getAttribute('data-theme');
+        var isDark = current === 'dark' || (!current && matchMedia('(prefers-color-scheme: dark)').matches);
+        var next = isDark ? 'light' : 'dark';
+        root.setAttribute('data-theme', next);
+        try { localStorage.setItem('pip-theme', next); } catch (e) {}
+      });
+
+      var pills = document.querySelectorAll('.pill');
+      var cards = document.querySelectorAll('.movie-card');
+      var searchInput = document.getElementById('q');
+      var searchBtn = document.getElementById('btn-cari');
+      var countEl = document.getElementById('result-count');
+      var titleEl = document.getElementById('list-title');
+      var activeFilter = 'all';
+
+      function filterMovies() {
+        var keyword = searchInput.value.trim().toLowerCase();
+        var visible = 0;
+
+        cards.forEach(function (card) {
+          var cats = (card.getAttribute('data-category') || '').toLowerCase();
+          var text = card.textContent.toLowerCase();
+          var matchCat = activeFilter === 'all' || cats.split(' ').indexOf(activeFilter) !== -1;
+          var matchSearch = !keyword || text.indexOf(keyword) !== -1;
+
+          if (matchCat && matchSearch) {
+            card.style.display = '';
+            visible++;
+          } else {
+            card.style.display = 'none';
+          }
         });
-    </script>
+
+        countEl.textContent = visible + ' hasil';
+      }
+
+      pills.forEach(function (pill) {
+        pill.addEventListener('click', function () {
+          pills.forEach(function (p) { p.classList.remove('is-active'); });
+          pill.classList.add('is-active');
+          activeFilter = pill.getAttribute('data-filter');
+          titleEl.textContent = activeFilter === 'all' ? 'Semua film' : pill.textContent;
+          filterMovies();
+        });
+      });
+
+      searchInput.addEventListener('input', filterMovies);
+      searchBtn.addEventListener('click', filterMovies);
+
+      document.querySelectorAll('.btn-simpan').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var saved = btn.classList.toggle('is-saved');
+          btn.textContent = saved ? '✓ Tersimpan' : '+ Simpan';
+        });
+      });
+    })();
+  </script>
 
 </body>
+
 </html>
