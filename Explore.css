@@ -1,7 +1,3 @@
-/* ==========================================================
-   PIP! | Explore (disamakan dengan sidebar & topbar index.html)
-   ========================================================== */
-
 :root {
   --bg: #FBF0EA;
   --sidebar: #2F4A3C;
@@ -63,8 +59,6 @@
   }
 }
 
-/* ---------- Base ---------- */
-
 *, *::before, *::after { box-sizing: border-box; }
 
 body {
@@ -101,8 +95,6 @@ body::before, body::after {
 }
 body::before { width: 440px; height: 440px; right: -170px; bottom: -190px; background: var(--blob); }
 body::after  { width: 320px; height: 320px; right: -150px; bottom: -250px; background: var(--blob-2); }
-
-/* ---------- Layout & Sidebar (sama dengan index.html) ---------- */
 
 .app {
   display: grid;
@@ -168,8 +160,6 @@ body::after  { width: 320px; height: 320px; right: -150px; bottom: -250px; backg
   background: var(--primary); border: 2px solid var(--bg);
 }
 
-/* ---------- Main & Topbar ---------- */
-
 .main {
   position: relative; z-index: 1;
   padding: 22px 36px 48px;
@@ -227,8 +217,6 @@ body::after  { width: 320px; height: 320px; right: -150px; bottom: -250px; backg
   color: #fff; font-weight: 500;
 }
 
-/* ---------- Explore Header & Filter Pills ---------- */
-
 .hero-section {
   margin-bottom: 20px;
 }
@@ -282,8 +270,6 @@ body::after  { width: 320px; height: 320px; right: -150px; bottom: -250px; backg
   font-size: 13px;
   color: var(--text-muted);
 }
-
-/* ---------- Movie Grid ---------- */
 
 .movie-grid {
   display: grid;
@@ -384,8 +370,6 @@ body::after  { width: 320px; height: 320px; right: -150px; bottom: -250px; backg
   color: var(--primary-text);
 }
 
-/* ---------- Footer ---------- */
-
 .footer {
   margin-top: 40px;
   padding-top: 18px;
@@ -394,8 +378,6 @@ body::after  { width: 320px; height: 320px; right: -150px; bottom: -250px; backg
   font-size: 13px;
   color: var(--text-muted);
 }
-
-/* ---------- Responsive (Tablet & Mobile) ---------- */
 
 @media (max-width: 900px) {
   .app { grid-template-columns: 76px minmax(0, 1fr); }

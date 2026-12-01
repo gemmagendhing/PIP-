@@ -59,8 +59,6 @@
   }
 }
 
-/* ---------- Base ---------- */
-
 *, *::before, *::after { box-sizing: border-box; }
 
 body {
@@ -99,7 +97,6 @@ body::before, body::after {
 body::before { width: 440px; height: 440px; right: -170px; bottom: -190px; background: var(--blob); }
 body::after  { width: 320px; height: 320px; right: -150px; bottom: -250px; background: var(--blob-2); }
 
-/* ---------- Layout & Sidebar (sama dengan index.html) ---------- */
 
 .app {
   display: grid;
@@ -165,8 +162,6 @@ body::after  { width: 320px; height: 320px; right: -150px; bottom: -250px; backg
   background: var(--primary); border: 2px solid var(--bg);
 }
 
-/* ---------- Main & Topbar ---------- */
-
 .main {
   position: relative; z-index: 1;
   padding: 22px 36px 48px;
@@ -202,8 +197,6 @@ body::after  { width: 320px; height: 320px; right: -150px; bottom: -250px; backg
   background: linear-gradient(135deg, var(--primary), var(--sidebar));
   color: #fff; font-weight: 500;
 }
-
-/* ---------- Profil Content ---------- */
 
 .profil {
   display: flex;
@@ -443,8 +436,6 @@ progress::-moz-progress-bar {
   border-color: var(--primary);
   background: var(--pink);
 }
-
-/* ---------- Responsive (Tablet & Mobile) ---------- */
 
 @media (max-width: 900px) {
   .app { grid-template-columns: 76px minmax(0, 1fr); }
