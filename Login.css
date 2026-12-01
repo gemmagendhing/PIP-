@@ -203,8 +203,4 @@ body:has(#mode-gelap:checked) .tombol { border-radius: 10px; }
   .kartu { grid-template-columns: 1fr; }
   .panel-kiri, .panel-kanan { padding: 32px 28px; }
   .toggle-label { right: 16px; top: 16px; }
-<<<<<<< HEAD
 }
-=======
-}
->>>>>>> cb3acfade03f043a1fdf6ad0807e48b0f175b02d
